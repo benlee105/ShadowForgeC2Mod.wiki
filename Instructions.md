@@ -86,3 +86,7 @@ In Kali Terminal running ShadowForgeC2, run shell commands like below and look f
 `shell hostname`  
   
 <img width="380" height="142" alt="image" src="https://github.com/user-attachments/assets/801dec9d-1463-49ec-8e2b-5651e0aacb9a" />
+
+## Troubleshooting: Commands not being executed
+1) Clear all messages in your Zoom chat,
+2) Re-run your C2 payload.
